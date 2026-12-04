@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Process a buffer.
 
 #### Params
-
 - **Buffer** `buffer`: The image buffer.
 - **Number** `width`: The width.
 - **Number** `height`: The height.
@@ -19,7 +18,6 @@ Process a buffer.
 Process a file.
 
 #### Params
-
 - **String** `filePath`: The file path to the image.
 
 #### Return
